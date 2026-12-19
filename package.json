@@ -1,0 +1,24 @@
+{
+  "name": "eightiesl-github-io",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "EightiesL — AI-native product builder. Personal site built with React, TypeScript and Vite, deployed to GitHub Pages.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "motion": "^15.0.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4"
+  }
+}
