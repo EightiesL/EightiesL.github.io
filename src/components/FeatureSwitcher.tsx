@@ -28,22 +28,18 @@ function QuestsPreview() {
   return (
     <MockWindow title="quests">
       <div className="mock-row">
-        <span className="mock-row-label">Daily Quests</span>
+        <span className="mock-row-label">Video Quests</span>
         <span className="pill pill-solid">Running</span>
       </div>
       <div className="mock-row">
-        <span className="mock-row-label">Game Simulator</span>
+        <span className="mock-row-label">Game Quests</span>
         <span className="pill">Zero-download</span>
       </div>
       <div className="mock-row">
-        <span className="mock-row-label">Video Automation</span>
+        <span className="mock-row-label">Stream Quests</span>
         <span className="pill">Queued</span>
       </div>
-      <div className="mock-row">
-        <span className="mock-row-label">Stream Automation</span>
-        <span className="pill">Queued</span>
-      </div>
-      <p className="mock-note">Quests complete without installing or launching the game.</p>
+      <p className="mock-note">Game quests complete in the simulator — zero downloads, nothing to install.</p>
     </MockWindow>
   )
 }
@@ -128,7 +124,7 @@ const FEATURES: Feature[] = [
   {
     id: 'quests',
     label: 'Quests & Game Simulator',
-    text: 'Complete Discord quests automatically — including zero-download Game Simulator, video, and stream automation.',
+    text: 'Automatically complete all three Discord quest types: video (watch and ads), playing a game via the zero-download Game Simulator, and streaming a game to someone else.',
     preview: <QuestsPreview />,
   },
   {

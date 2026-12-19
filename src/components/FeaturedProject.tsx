@@ -32,9 +32,10 @@ export default function FeaturedProject() {
 
       <Reveal delay={0.1}>
         <p className="project-desc">
-          Complete quests — including zero-download Game Simulator, video, and stream automation —
-          send automated messages with Auto Typer, join voice channels and AFK with Auto VC, and
-          manage multiple accounts. All in one desktop app, while you focus on what matters.
+          Complete any Discord quest type — video (watch and ads), playing a game via the
+          zero-download Game Simulator, or streaming — send automated messages with Auto Typer,
+          join voice channels and AFK with Auto VC, and manage multiple accounts. All in one
+          desktop app, while you focus on what matters.
         </p>
       </Reveal>
 
