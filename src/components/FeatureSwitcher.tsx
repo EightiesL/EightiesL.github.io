@@ -124,7 +124,7 @@ const FEATURES: Feature[] = [
   {
     id: 'quests',
     label: 'Quests & Game Simulator',
-    text: 'Automatically complete all three Discord quest types: video (watch and ads), playing a game via the zero-download Game Simulator, and streaming a game to someone else.',
+    text: 'Automatically complete all three Discord quest types: video (watch an ad), playing a game via the zero-download Game Simulator, and streaming a game to someone else.',
     preview: <QuestsPreview />,
   },
   {
