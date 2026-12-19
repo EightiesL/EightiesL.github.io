@@ -90,7 +90,7 @@ button {
   top: -100%;
   left: 16px;
   z-index: 100;
-  padding: 10px 16px;
+  padding: 8px 16px;
   background: var(--text);
   color: var(--ink);
   font-family: var(--font-mono);
@@ -150,14 +150,6 @@ button {
   overflow: hidden;
 }
 
-.hero::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background: radial-gradient(640px circle at 50% 36%, rgba(255, 255, 255, 0.055), transparent 70%);
-  pointer-events: none;
-}
-
 .hero-inner {
   position: relative;
   display: flex;
@@ -200,7 +192,7 @@ button {
 
 .hero-name {
   font-size: clamp(3.25rem, 12vw, 7.5rem);
-  font-weight: 700;
+  font-weight: 500;
   letter-spacing: -0.035em;
   line-height: 0.95;
   margin-bottom: 28px;
@@ -318,12 +310,12 @@ button {
   width: 32px;
   height: 1px;
   background: var(--line-strong);
-  margin-top: 14px;
+  margin-top: 12px;
 }
 
 .section-title {
   font-size: clamp(2rem, 5vw, 3rem);
-  font-weight: 700;
+  font-weight: 500;
   letter-spacing: -0.02em;
   line-height: 1.05;
   margin-bottom: 36px;
@@ -339,7 +331,7 @@ button {
 }
 
 .prose p + p {
-  margin-top: 18px;
+  margin-top: 16px;
 }
 
 .prose strong {
@@ -366,14 +358,14 @@ button {
 
 .fact-cell {
   background: var(--ink);
-  padding: 22px 20px;
+  padding: 24px 20px;
 }
 
 .fact-cell dt {
   font-family: var(--font-mono);
   font-size: 0.75rem;
   color: var(--text-faint);
-  margin-bottom: 10px;
+  margin-bottom: 8px;
 }
 
 .fact-cell dd {
@@ -429,7 +421,7 @@ button {
   font-family: var(--font-mono);
   font-size: 0.875rem;
   color: var(--text-faint);
-  padding-top: 5px;
+  padding-top: 4px;
 }
 
 .step-title {
@@ -452,7 +444,7 @@ button {
   font-weight: 500;
   line-height: 1.35;
   letter-spacing: -0.01em;
-  margin-bottom: 22px;
+  margin-bottom: 24px;
 }
 
 .project-desc {
@@ -476,8 +468,8 @@ button {
 .btn {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
-  padding: 13px 24px;
+  gap: 8px;
+  padding: 12px 24px;
   border: 1px solid transparent;
   border-radius: var(--radius);
   font-family: var(--font-display);
@@ -534,7 +526,7 @@ button {
   color: var(--text-dim);
   border: 1px solid var(--line-strong);
   border-radius: var(--radius);
-  padding: 6px 11px;
+  padding: 6px 12px;
 }
 
 /* ---------- Feature switcher ---------- */
@@ -567,7 +559,7 @@ button {
   background: transparent;
   border: 1px solid transparent;
   border-radius: var(--radius);
-  padding: 9px 14px;
+  padding: 8px 12px;
   white-space: nowrap;
   cursor: pointer;
   transition:
@@ -630,8 +622,8 @@ button {
 .mock-bar {
   display: flex;
   align-items: center;
-  gap: 7px;
-  padding: 11px 14px;
+  gap: 8px;
+  padding: 12px 16px;
   background: var(--surface);
   border-bottom: 1px solid var(--line);
 }
@@ -654,7 +646,7 @@ button {
 
 .mock-body {
   display: grid;
-  gap: 10px;
+  gap: 8px;
   padding: 16px;
 }
 
@@ -663,7 +655,7 @@ button {
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  padding: 11px 12px;
+  padding: 12px 16px;
   border: 1px solid var(--line);
   border-radius: var(--radius);
   background: var(--surface);
@@ -688,7 +680,7 @@ button {
   color: var(--text-dim);
   border: 1px solid var(--line-strong);
   border-radius: var(--radius);
-  padding: 3px 8px;
+  padding: 4px 8px;
   white-space: nowrap;
 }
 
@@ -702,7 +694,7 @@ button {
   display: flex;
   align-items: center;
   gap: 2px;
-  padding: 11px 12px;
+  padding: 12px 16px;
   border: 1px solid var(--line-strong);
   border-radius: var(--radius);
   background: var(--ink);
@@ -746,7 +738,7 @@ button {
   background: transparent;
   border: 1px solid var(--line-strong);
   border-radius: var(--radius);
-  padding: 6px 11px;
+  padding: 6px 12px;
   white-space: nowrap;
 }
 
@@ -761,7 +753,7 @@ button {
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  padding: 11px 12px;
+  padding: 12px 16px;
   border: 1px solid var(--line);
   border-radius: var(--radius);
   background: var(--surface);
@@ -829,7 +821,7 @@ button {
   background: var(--surface);
   padding: 48px 32px;
   display: grid;
-  gap: 22px;
+  gap: 20px;
   justify-items: start;
   max-width: 640px;
 }
@@ -873,7 +865,7 @@ button {
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 14px 24px;
+  gap: 16px 24px;
   font-family: var(--font-mono);
   font-size: 0.75rem;
   color: var(--text-faint);
@@ -914,7 +906,7 @@ button {
 
   .step {
     grid-template-columns: 40px minmax(0, 1fr);
-    gap: 14px;
+    gap: 16px;
   }
 
   .panel {
