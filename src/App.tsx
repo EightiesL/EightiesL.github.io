@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import Scroll3D from './components/canvas'
 import Hero from './components/Hero'
 import About from './components/About'
 import FaithStudies from './components/FaithStudies'
@@ -12,6 +13,9 @@ export default function App() {
 
   return (
     <>
+      {/* Fixed 3D canvas behind all content — scrolls stay on screen while HTML moves over it */}
+      <Scroll3D />
+
       {/* Apple global-nav */}
       <nav className="global-nav" aria-label="Global navigation">
         <div className="global-nav-inner">

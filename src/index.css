@@ -77,6 +77,7 @@ html {
 body {
   background: var(--canvas);
   color: var(--ink);
+  /* Fallback background if WebGL canvas is unavailable */
   font-family: var(--font-text), var(--font-text-fallback);
   font-weight: 400;
   font-size: 17px;
@@ -209,18 +210,19 @@ button {
   overflow: hidden;
 }
 
+/* Semi-transparent section backgrounds let the 3D canvas show through softly */
 .section.light {
-  background: var(--canvas);
+  background: rgba(255, 255, 255, 0.94);
   color: var(--ink);
 }
 
 .section.dark {
-  background: var(--surface-tile-1);
+  background: rgba(39, 39, 41, 0.94);
   color: var(--body-on-dark);
 }
 
 .section.parchment {
-  background: var(--canvas-parchment);
+  background: rgba(245, 245, 247, 0.94);
   color: var(--ink);
 }
 
