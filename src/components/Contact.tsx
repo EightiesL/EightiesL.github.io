@@ -1,5 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { AnimatePresence, motion } from 'motion/react'
+import Section from './Section'
+import Reveal from './Reveal'
 
 const HANDLE = '@eightiesl'
 
@@ -29,14 +31,12 @@ export default function Contact() {
   }
 
   return (
-    <section id="contact" className="section dark">
-      <div className="container section-stack">
-        <h2 className="section-heading">Find me on Discord</h2>
-        <p className="section-lead contact-note">
-          Discord is the only place I respond — no email, no socials.
-        </p>
-
+    <Section id="contact" title="Find me on Discord">
+      <Reveal delay={0.05}>
         <div className="contact-card">
+          <p className="contact-note">
+            Discord is the only place I respond — no email, no socials.
+          </p>
           <p className="contact-handle">{HANDLE}</p>
           <button type="button" className="btn btn-primary" onClick={copyHandle}>
             <AnimatePresence mode="wait" initial={false}>
@@ -55,7 +55,7 @@ export default function Contact() {
             {copied ? 'Discord handle copied to clipboard.' : ''}
           </p>
         </div>
-      </div>
-    </section>
+      </Reveal>
+    </Section>
   )
 }

@@ -1,16 +1,19 @@
+import Section from './Section'
+import Reveal from './Reveal'
+
 const steps = [
   {
-    n: '1',
+    n: '01',
     title: 'Define the vision',
     body: 'I set the product direction, the constraints, and what done looks like.',
   },
   {
-    n: '2',
+    n: '02',
     title: 'Give the AI room',
     body: 'It reasons, architects, and writes the code while I steer the outcome.',
   },
   {
-    n: '3',
+    n: '03',
     title: 'Iterate together',
     body: 'We refine through ideation, iterative improvements, and bug testing until it is right.',
   },
@@ -18,17 +21,18 @@ const steps = [
 
 export default function HowIWork() {
   return (
-    <section id="how-i-work" className="section dark">
-      <div className="container section-stack">
-        <h2 className="section-heading">How I work</h2>
-        <p className="section-lead">
+    <Section id="how-i-work" title="How I work">
+      <Reveal delay={0.05}>
+        <p className="steps-lead">
           My primary workflow is directing AI for coding and agentic tasks. I act like a Product
           Manager:
         </p>
+      </Reveal>
 
-        <div className="steps-list">
-          {steps.map((step) => (
-            <div key={step.n} className="step">
+      <div className="steps">
+        {steps.map((step, index) => (
+          <Reveal key={step.n} delay={0.08 + index * 0.07}>
+            <div className="step">
               <span className="step-n" aria-hidden="true">
                 {step.n}
               </span>
@@ -37,9 +41,9 @@ export default function HowIWork() {
                 <p className="step-body">{step.body}</p>
               </div>
             </div>
-          ))}
-        </div>
+          </Reveal>
+        ))}
       </div>
-    </section>
+    </Section>
   )
 }

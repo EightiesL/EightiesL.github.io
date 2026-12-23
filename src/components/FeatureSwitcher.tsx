@@ -28,18 +28,22 @@ function QuestsPreview() {
   return (
     <MockWindow title="quests">
       <div className="mock-row">
-        <span className="mock-row-label">Video Quests</span>
+        <span className="mock-row-label">Daily Quests</span>
         <span className="pill pill-solid">Running</span>
       </div>
       <div className="mock-row">
-        <span className="mock-row-label">Game Quests</span>
+        <span className="mock-row-label">Game Simulator</span>
         <span className="pill">Zero-download</span>
       </div>
       <div className="mock-row">
-        <span className="mock-row-label">Stream Quests</span>
+        <span className="mock-row-label">Video Automation</span>
         <span className="pill">Queued</span>
       </div>
-      <p className="mock-note">Game quests complete in the simulator — zero downloads, nothing to install.</p>
+      <div className="mock-row">
+        <span className="mock-row-label">Stream Automation</span>
+        <span className="pill">Queued</span>
+      </div>
+      <p className="mock-note">Quests complete without installing or launching the game.</p>
     </MockWindow>
   )
 }
@@ -124,7 +128,7 @@ const FEATURES: Feature[] = [
   {
     id: 'quests',
     label: 'Quests & Game Simulator',
-    text: 'Automatically complete all three Discord quest types: video (watch an ad), playing a game via the zero-download Game Simulator, and streaming a game to someone else.',
+    text: 'Complete Discord quests automatically — including zero-download Game Simulator, video, and stream automation.',
     preview: <QuestsPreview />,
   },
   {
@@ -147,10 +151,6 @@ const FEATURES: Feature[] = [
   },
 ]
 
-/**
- * Interactive module switcher for Discord Automator: accessible ARIA tabs
- * with spring-physics panel transitions between monochrome UI previews.
- */
 export default function FeatureSwitcher() {
   const [active, setActive] = useState(0)
   const tabRefs = useRef<(HTMLButtonElement | null)[]>([])
