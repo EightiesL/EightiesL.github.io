@@ -14,6 +14,16 @@ export default function Scroll3D() {
   const [reducedMotion, setReducedMotion] = useState(false);
   const rafRef = useRef<number | null>(null);
 
+  // Hooks must be called at the top level — move useCallback up here.
+  const update = useCallback(() => {
+    const docHeight = document.documentElement.scrollHeight;
+    const viewportHeight = window.innerHeight;
+    const maxScroll = docHeight - viewportHeight;
+    const p = maxScroll > 0 ? Math.min(Math.max(window.scrollY / maxScroll, 0), 1) : 0;
+    setScrollProgress(p);
+    rafRef.current = requestAnimationFrame(update);
+  }, []);
+
   // Detect reduced-motion preference
   useEffect(() => {
     const mq = window.matchMedia('(prefers-reduced-motion: reduce)');
@@ -25,19 +35,11 @@ export default function Scroll3D() {
 
   // Track scroll progress with rAF for smooth, jitter-free updates
   useEffect(() => {
-    const update = useCallback(() => {
-      const docHeight = document.documentElement.scrollHeight;
-      const viewportHeight = window.innerHeight;
-      const maxScroll = docHeight - viewportHeight;
-      const p = maxScroll > 0 ? Math.min(Math.max(window.scrollY / maxScroll, 0), 1) : 0;
-      setScrollProgress(p);
-      rafRef.current = requestAnimationFrame(update);
-    }, []);
     update();
     return () => {
       if (rafRef.current) cancelAnimationFrame(rafRef.current);
     };
-  }, []);
+  }, [update]);
 
   return (
     <div className="canvas-container">
