@@ -3,8 +3,12 @@
 Personal site of **EightiesL** — AI-native product builder and creator of
 [Discord Automator](https://github.com/EightiesL/discord-automation).
 
-Built with React 19, TypeScript, and Vite, with spring-physics motion from the
-`motion` library. Deployed to GitHub Pages as a user site at the domain root.
+Redesigned with the **Apple design system** (design-md/apple/DESIGN.md):
+SF Pro typography, Action Blue (#0066cc) single accent, alternating light/dark
+product tiles, pill CTAs, photography-first layout.
+
+Built with React 19, TypeScript, and Vite. Deployed to GitHub Pages as a user
+site at the domain root.
 
 ## Local development
 
@@ -18,9 +22,8 @@ npm run preview    # serve the production build locally
 ## Avatar
 
 Drop your profile picture at `public/pfp.jpg` (square, 352×352 px or larger).
-It shows in the hero at 176×176 CSS pixels (2× for retina) and is rendered in
-grayscale to keep the strict black-and-white theme. Until the file exists, the
-hero shows an "8L" monogram fallback.
+It shows in the hero at 176×176 CSS pixels (2× for retina). Until the file
+exists, the hero shows an "8L" monogram fallback.
 
 ## Deployment
 

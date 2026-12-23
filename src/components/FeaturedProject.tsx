@@ -1,5 +1,3 @@
-import Section from './Section'
-import Reveal from './Reveal'
 import FeatureSwitcher from './FeatureSwitcher'
 
 const REPO_URL = 'https://github.com/EightiesL/discord-automation'
@@ -9,8 +7,8 @@ const stack = ['Tauri 2', 'Rust', 'Vue 3', 'TypeScript', 'Pinia', 'TailwindCSS']
 function GitHubMark() {
   return (
     <svg
-      width="18"
-      height="18"
+      width="16"
+      height="16"
       viewBox="0 0 16 16"
       fill="currentColor"
       aria-hidden="true"
@@ -23,24 +21,21 @@ function GitHubMark() {
 
 export default function FeaturedProject() {
   return (
-    <Section id="featured-project" title="Discord Automator">
-      <Reveal delay={0.05}>
-        <p className="project-tagline">
+    <section id="featured-project" className="section light">
+      <div className="container section-stack">
+        <h2 className="section-heading">Discord Automator</h2>
+        <p className="section-lead">
           Automate Discord quests, messages, and voice channels with one click.
         </p>
-      </Reveal>
 
-      <Reveal delay={0.1}>
-        <p className="project-desc">
+        <p className="section-lead" style={{ marginTop: 'var(--spacing-xl)' }}>
           Complete any Discord quest type — video (watch an ad), playing a game via the
           zero-download Game Simulator, or streaming — send automated messages with Auto Typer,
           join voice channels and AFK with Auto VC, and manage multiple accounts. All in one
           desktop app, while you focus on what matters.
         </p>
-      </Reveal>
 
-      <Reveal delay={0.15}>
-        <div className="project-actions">
+        <div className="project-actions" style={{ marginTop: 'var(--spacing-xl)' }}>
           <a
             className="btn btn-primary"
             href={REPO_URL}
@@ -50,7 +45,8 @@ export default function FeaturedProject() {
             <GitHubMark />
             View on GitHub
           </a>
-          <ul className="chip-row" aria-label="Tech stack">
+
+          <ul className="chip-row" aria-label="Tech stack" style={{ marginTop: 'var(--spacing-md)' }}>
             {stack.map((tech) => (
               <li key={tech} className="chip">
                 {tech}
@@ -58,11 +54,9 @@ export default function FeaturedProject() {
             ))}
           </ul>
         </div>
-      </Reveal>
 
-      <Reveal delay={0.2}>
         <FeatureSwitcher />
-      </Reveal>
-    </Section>
+      </div>
+    </section>
   )
 }
